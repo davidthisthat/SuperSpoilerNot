@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-22T18:56:30.460Z",
+  "lastUpdated": "2026-11-28T23:51:39.357Z",
   "matches": {
     "1_Lausanne-Sport - Grasshoppers": {
       "url": "https://www.srf.ch/play/tv/-/video/-?urn=urn:srf:video:e074c25d-3f1f-46ca-ac0c-186911f7d232",
@@ -552,6 +552,27 @@
       "foundAt": "2026-11-22T18:56:30.460Z",
       "title": "Hunziker-Doppelpack reicht nicht: Hack rettet dem FCZ einen Punkt",
       "urn": "urn:srf:video:98bfde30-58ed-4960-a63f-a88b4e76f2bd",
+      "type": "Standalone"
+    },
+    "15_Grasshoppers - FC Basel": {
+      "url": "https://www.srf.ch/play/tv/-/video/-?urn=urn:srf:video:1f654638-b781-4250-be36-e9c739a27923",
+      "foundAt": "2026-11-28T23:51:02.040Z",
+      "title": "GC verschärft Basels Krise",
+      "urn": "urn:srf:video:1f654638-b781-4250-be36-e9c739a27923",
+      "type": "Sendung"
+    },
+    "15_Servette FC - Lausanne-Sport": {
+      "url": "https://www.srf.ch/play/tv/-/video/-?urn=urn:srf:video:6ae50fac-fea0-4d8b-a905-cbbacf079bcb",
+      "foundAt": "2026-11-28T23:51:14.638Z",
+      "title": "Zähes Léman-Derby endet torlos",
+      "urn": "urn:srf:video:6ae50fac-fea0-4d8b-a905-cbbacf079bcb",
+      "type": "Standalone"
+    },
+    "15_FC Vaduz - FC Zürich": {
+      "url": "https://www.srf.ch/play/tv/-/video/-?urn=urn:srf:video:ef2a9dba-1a02-4eb3-af06-6d342f4b5d4e",
+      "foundAt": "2026-11-28T23:51:39.357Z",
+      "title": "Der FCZ wahrt in Vaduz seine lange Ungeschlagenheit",
+      "urn": "urn:srf:video:ef2a9dba-1a02-4eb3-af06-6d342f4b5d4e",
       "type": "Standalone"
     }
   }
