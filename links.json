@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T23:51:39.357Z",
+  "lastUpdated": "2026-11-29T21:46:13.341Z",
   "matches": {
     "1_Lausanne-Sport - Grasshoppers": {
       "url": "https://www.srf.ch/play/tv/-/video/-?urn=urn:srf:video:e074c25d-3f1f-46ca-ac0c-186911f7d232",
@@ -573,6 +573,27 @@
       "foundAt": "2026-11-28T23:51:39.357Z",
       "title": "Der FCZ wahrt in Vaduz seine lange Ungeschlagenheit",
       "urn": "urn:srf:video:ef2a9dba-1a02-4eb3-af06-6d342f4b5d4e",
+      "type": "Standalone"
+    },
+    "15_FC Luzern - FC Lugano": {
+      "url": "https://www.srf.ch/play/tv/-/video/-?urn=urn:srf:video:50c0355c-88b6-41ab-9464-769f1420e40a",
+      "foundAt": "2026-11-29T21:46:10.739Z",
+      "title": "Lugano kontert naive Luzerner aus – und spielt doch nur remis",
+      "urn": "urn:srf:video:50c0355c-88b6-41ab-9464-769f1420e40a",
+      "type": "Standalone"
+    },
+    "15_FC Sion - BSC Young Boys": {
+      "url": "https://www.srf.ch/play/tv/-/video/-?urn=urn:srf:video:2e2ec515-8d44-4068-bc04-754e8b186bda",
+      "foundAt": "2026-11-29T21:46:11.587Z",
+      "title": "Immer wieder Essende: YB bindet Sion zurück",
+      "urn": "urn:srf:video:2e2ec515-8d44-4068-bc04-754e8b186bda",
+      "type": "Standalone"
+    },
+    "15_FC Thun - FC St. Gallen": {
+      "url": "https://www.srf.ch/play/tv/-/video/-?urn=urn:srf:video:293b401b-4cbb-458a-96a3-d26e19673d0d",
+      "foundAt": "2026-11-29T21:46:13.341Z",
+      "title": "Maier erst Torschütze, dann im Lattenglück: Heimsieg für Thun",
+      "urn": "urn:srf:video:293b401b-4cbb-458a-96a3-d26e19673d0d",
       "type": "Standalone"
     }
   }
