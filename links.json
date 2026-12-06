@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T21:46:13.341Z",
+  "lastUpdated": "2026-12-06T00:24:42.129Z",
   "matches": {
     "1_Lausanne-Sport - Grasshoppers": {
       "url": "https://www.srf.ch/play/tv/-/video/-?urn=urn:srf:video:e074c25d-3f1f-46ca-ac0c-186911f7d232",
@@ -594,6 +594,27 @@
       "foundAt": "2026-11-29T21:46:13.341Z",
       "title": "Maier erst Torschütze, dann im Lattenglück: Heimsieg für Thun",
       "urn": "urn:srf:video:293b401b-4cbb-458a-96a3-d26e19673d0d",
+      "type": "Standalone"
+    },
+    "16_FC Thun - FC Luzern": {
+      "url": "https://www.srf.ch/play/tv/-/video/-?urn=urn:srf:video:f9c2d004-b7ef-4544-bd89-11b66d203e17",
+      "foundAt": "2026-12-06T00:24:40.311Z",
+      "title": "Thun und Luzern schenken sich nichts und teilen die Punkte",
+      "urn": "urn:srf:video:f9c2d004-b7ef-4544-bd89-11b66d203e17",
+      "type": "Standalone"
+    },
+    "16_FC Vaduz - BSC Young Boys": {
+      "url": "https://www.srf.ch/play/tv/-/video/-?urn=urn:srf:video:f51e0ba7-09f7-42ee-aad7-ec132557c399",
+      "foundAt": "2026-12-06T00:24:41.226Z",
+      "title": "YB mit Minisieg in Vaduz",
+      "urn": "urn:srf:video:f51e0ba7-09f7-42ee-aad7-ec132557c399",
+      "type": "Sendung"
+    },
+    "16_FC Zürich - FC Lugano": {
+      "url": "https://www.srf.ch/play/tv/-/video/-?urn=urn:srf:video:417fd3c3-d0b6-4b7c-884f-bd693f7b9592",
+      "foundAt": "2026-12-06T00:24:42.129Z",
+      "title": "Steffen vom Unglücksraben zum Helden: Lugano spielt beim FCZ 1:1",
+      "urn": "urn:srf:video:417fd3c3-d0b6-4b7c-884f-bd693f7b9592",
       "type": "Standalone"
     }
   }
