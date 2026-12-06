@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T00:24:42.129Z",
+  "lastUpdated": "2026-12-06T23:02:22.849Z",
   "matches": {
     "1_Lausanne-Sport - Grasshoppers": {
       "url": "https://www.srf.ch/play/tv/-/video/-?urn=urn:srf:video:e074c25d-3f1f-46ca-ac0c-186911f7d232",
@@ -616,6 +616,20 @@
       "title": "Steffen vom Unglücksraben zum Helden: Lugano spielt beim FCZ 1:1",
       "urn": "urn:srf:video:417fd3c3-d0b6-4b7c-884f-bd693f7b9592",
       "type": "Standalone"
+    },
+    "16_Lausanne-Sport - FC Sion": {
+      "url": "https://www.srf.ch/play/tv/-/video/-?urn=urn:srf:video:d2f852c8-3f71-49bd-bb47-eb5c8bd46b5c",
+      "foundAt": "2026-12-06T23:02:21.752Z",
+      "title": "Remis zwischen Lausanne und Sion",
+      "urn": "urn:srf:video:d2f852c8-3f71-49bd-bb47-eb5c8bd46b5c",
+      "type": "Sendung"
+    },
+    "16_FC St. Gallen - Grasshoppers": {
+      "url": "https://www.srf.ch/play/tv/-/video/-?urn=urn:srf:video:5bedac2f-94b1-4b39-85ed-9cfdc43522c7",
+      "foundAt": "2026-12-06T23:02:22.849Z",
+      "title": "St. Gallen macht gegen GC früh alles klar",
+      "urn": "urn:srf:video:5bedac2f-94b1-4b39-85ed-9cfdc43522c7",
+      "type": "Sendung"
     }
   }
 }
