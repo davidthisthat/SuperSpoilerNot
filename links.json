@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T23:02:22.849Z",
+  "lastUpdated": "2026-12-07T04:14:25.686Z",
   "matches": {
     "1_Lausanne-Sport - Grasshoppers": {
       "url": "https://www.srf.ch/play/tv/-/video/-?urn=urn:srf:video:e074c25d-3f1f-46ca-ac0c-186911f7d232",
@@ -629,6 +629,13 @@
       "foundAt": "2026-12-06T23:02:22.849Z",
       "title": "St. Gallen macht gegen GC früh alles klar",
       "urn": "urn:srf:video:5bedac2f-94b1-4b39-85ed-9cfdc43522c7",
+      "type": "Sendung"
+    },
+    "16_FC Basel - Servette FC": {
+      "url": "https://www.srf.ch/play/tv/-/video/-?urn=urn:srf:video:10c405d5-24e5-4f52-ac00-9770d433bfba",
+      "foundAt": "2026-12-07T04:14:25.686Z",
+      "title": "Basel gewinnt wieder nicht",
+      "urn": "urn:srf:video:10c405d5-24e5-4f52-ac00-9770d433bfba",
       "type": "Sendung"
     }
   }
