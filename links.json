@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T07:52:22.313Z",
+  "lastUpdated": "2026-12-13T23:25:20.062Z",
   "matches": {
     "1_Lausanne-Sport - Grasshoppers": {
       "url": "https://www.srf.ch/play/tv/-/video/-?urn=urn:srf:video:e074c25d-3f1f-46ca-ac0c-186911f7d232",
@@ -657,6 +657,27 @@
       "foundAt": "2026-12-13T07:52:22.313Z",
       "title": "Emmanuel trifft spät zum Ausgleich: FCZ und GC trennen sich 2:2",
       "urn": "urn:srf:video:3923d65f-8aab-4b73-9681-508f539bbc20",
+      "type": "Standalone"
+    },
+    "17_FC Lugano - FC Thun": {
+      "url": "https://www.srf.ch/play/tv/-/video/-?urn=urn:srf:video:903e95a8-e00d-4ada-8dbd-e9824f0020b7",
+      "foundAt": "2026-12-13T23:25:18.293Z",
+      "title": "2:1 gegen Thun: Lugano zurück auf dem Leaderthron",
+      "urn": "urn:srf:video:903e95a8-e00d-4ada-8dbd-e9824f0020b7",
+      "type": "Standalone"
+    },
+    "17_FC Luzern - Servette FC": {
+      "url": "https://www.srf.ch/play/tv/-/video/-?urn=urn:srf:video:e32b9ed8-7413-41b8-9569-aec5e1411269",
+      "foundAt": "2026-12-13T23:25:19.362Z",
+      "title": "Luzern kann gegen Servette doch noch gewinnen",
+      "urn": "urn:srf:video:e32b9ed8-7413-41b8-9569-aec5e1411269",
+      "type": "Standalone"
+    },
+    "17_FC Sion - FC Basel": {
+      "url": "https://www.srf.ch/play/tv/-/video/-?urn=urn:srf:video:8580a3c3-eb4a-4148-87c1-f56dcab586e0",
+      "foundAt": "2026-12-13T23:25:20.062Z",
+      "title": "Spätes Drama im Wallis: Sion ringt den FCB mit 3:2 nieder",
+      "urn": "urn:srf:video:8580a3c3-eb4a-4148-87c1-f56dcab586e0",
       "type": "Standalone"
     }
   }
