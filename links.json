@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T04:14:25.686Z",
+  "lastUpdated": "2026-12-13T07:52:22.313Z",
   "matches": {
     "1_Lausanne-Sport - Grasshoppers": {
       "url": "https://www.srf.ch/play/tv/-/video/-?urn=urn:srf:video:e074c25d-3f1f-46ca-ac0c-186911f7d232",
@@ -637,6 +637,27 @@
       "title": "Basel gewinnt wieder nicht",
       "urn": "urn:srf:video:10c405d5-24e5-4f52-ac00-9770d433bfba",
       "type": "Sendung"
+    },
+    "17_FC St. Gallen - FC Vaduz": {
+      "url": "https://www.srf.ch/play/tv/-/video/-?urn=urn:srf:video:d7f718cd-7b0f-45b6-882b-7eedf3f5c4e8",
+      "foundAt": "2026-12-13T07:52:20.079Z",
+      "title": "Erster Auswärtssieg: Vaduz düpiert St. Gallen",
+      "urn": "urn:srf:video:d7f718cd-7b0f-45b6-882b-7eedf3f5c4e8",
+      "type": "Standalone"
+    },
+    "17_BSC Young Boys - Lausanne-Sport": {
+      "url": "https://www.srf.ch/play/tv/-/video/-?urn=urn:srf:video:2b6c8b97-f948-4765-9856-ffd08ccf958e",
+      "foundAt": "2026-12-13T07:52:21.810Z",
+      "title": "YB deklassiert Lausanne",
+      "urn": "urn:srf:video:2b6c8b97-f948-4765-9856-ffd08ccf958e",
+      "type": "Sendung"
+    },
+    "17_FC Zürich - Grasshoppers": {
+      "url": "https://www.srf.ch/play/tv/-/video/-?urn=urn:srf:video:3923d65f-8aab-4b73-9681-508f539bbc20",
+      "foundAt": "2026-12-13T07:52:22.313Z",
+      "title": "Emmanuel trifft spät zum Ausgleich: FCZ und GC trennen sich 2:2",
+      "urn": "urn:srf:video:3923d65f-8aab-4b73-9681-508f539bbc20",
+      "type": "Standalone"
     }
   }
 }
