@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T23:25:20.062Z",
+  "lastUpdated": "2026-12-19T21:50:09.421Z",
   "matches": {
     "1_Lausanne-Sport - Grasshoppers": {
       "url": "https://www.srf.ch/play/tv/-/video/-?urn=urn:srf:video:e074c25d-3f1f-46ca-ac0c-186911f7d232",
@@ -678,6 +678,27 @@
       "foundAt": "2026-12-13T23:25:20.062Z",
       "title": "Spätes Drama im Wallis: Sion ringt den FCB mit 3:2 nieder",
       "urn": "urn:srf:video:8580a3c3-eb4a-4148-87c1-f56dcab586e0",
+      "type": "Standalone"
+    },
+    "18_FC Basel - FC Zürich": {
+      "url": "https://www.srf.ch/play/tv/-/video/-?urn=urn:srf:video:a2907251-8493-44f5-bc38-b8b3883061b9",
+      "foundAt": "2026-12-19T21:49:34.700Z",
+      "title": "FCB-FCZ abgebrochen: Letzter Klassiker des Jahres dauert nur 15 Minuten",
+      "urn": "urn:srf:video:a2907251-8493-44f5-bc38-b8b3883061b9",
+      "type": "Standalone"
+    },
+    "18_Grasshoppers - FC Luzern": {
+      "url": "https://www.srf.ch/play/tv/-/video/-?urn=urn:srf:video:a29c3bd6-2bb3-4021-aa8a-c8967601e36e",
+      "foundAt": "2026-12-19T21:49:36.469Z",
+      "title": "GC-Verteidiger Pllana: Zuerst Brummschädel, dann Matchwinner",
+      "urn": "urn:srf:video:a29c3bd6-2bb3-4021-aa8a-c8967601e36e",
+      "type": "Standalone"
+    },
+    "18_Lausanne-Sport - FC St. Gallen": {
+      "url": "https://www.srf.ch/play/tv/-/video/-?urn=urn:srf:video:fc185b28-23c5-4100-8823-9cbe9bedd1bd",
+      "foundAt": "2026-12-19T21:49:37.357Z",
+      "title": "Punkteteilung bei Lausanne - St. Gallen",
+      "urn": "urn:srf:video:fc185b28-23c5-4100-8823-9cbe9bedd1bd",
       "type": "Standalone"
     }
   }
