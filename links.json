@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T21:50:09.421Z",
+  "lastUpdated": "2026-12-20T20:01:06.017Z",
   "matches": {
     "1_Lausanne-Sport - Grasshoppers": {
       "url": "https://www.srf.ch/play/tv/-/video/-?urn=urn:srf:video:e074c25d-3f1f-46ca-ac0c-186911f7d232",
@@ -699,6 +699,27 @@
       "foundAt": "2026-12-19T21:49:37.357Z",
       "title": "Punkteteilung bei Lausanne - St. Gallen",
       "urn": "urn:srf:video:fc185b28-23c5-4100-8823-9cbe9bedd1bd",
+      "type": "Standalone"
+    },
+    "18_Servette FC - BSC Young Boys": {
+      "url": "https://www.srf.ch/play/tv/-/video/-?urn=urn:srf:video:6e9e9983-28bb-4ad0-a817-ecdda9a5c0c4",
+      "foundAt": "2026-12-20T20:00:58.945Z",
+      "title": "Doppelter Essende schiesst YB gegen Servette zum Sieg",
+      "urn": "urn:srf:video:6e9e9983-28bb-4ad0-a817-ecdda9a5c0c4",
+      "type": "Standalone"
+    },
+    "18_FC Thun - FC Sion": {
+      "url": "https://www.srf.ch/play/tv/-/video/-?urn=urn:srf:video:c4f2f5e1-2e61-4f4b-b20b-0010876955fe",
+      "foundAt": "2026-12-20T20:00:59.397Z",
+      "title": "Ein Sion-Konter reicht zum Sieg gegen taumelndes Thun",
+      "urn": "urn:srf:video:c4f2f5e1-2e61-4f4b-b20b-0010876955fe",
+      "type": "Standalone"
+    },
+    "18_FC Vaduz - FC Lugano": {
+      "url": "https://www.srf.ch/play/tv/-/video/-?urn=urn:srf:video:1d52631a-e6d2-44d4-a789-09d3f4aa262e",
+      "foundAt": "2026-12-20T20:01:06.017Z",
+      "title": "Lugano holt spät ein 0:2 auf – und ärgert sich dennoch",
+      "urn": "urn:srf:video:1d52631a-e6d2-44d4-a789-09d3f4aa262e",
       "type": "Standalone"
     }
   }
